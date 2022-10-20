@@ -3,5 +3,5 @@ Welcome to the Rasterizer_from_scratch wiki!
 ![Tries With Lines](https://github.com/rupak10987/Rasterizer_from_scratch/blob/5736793d437607b50fbd9e4e3efed8c3acb41c36/Dev_Log_IMG/1_line_draw.PNG)
 # Dev Log 2: filled Tries
 ![Filled_tries](https://github.com/rupak10987/Rasterizer_from_scratch/blob/1594465c40c8ed462415f3599623397bd2fb0321/Dev_Log_IMG/2_filled_tries.PNG)
-# Dev Log 3:3D projection
+# Dev Log 3: 3D projection
 ![3D Projection](https://github.com/rupak10987/Rasterizer_from_scratch/blob/890d2187176412007037529b636dcc2dd86cd962/Dev_Log_IMG/3d_projection.PNG)
