@@ -5,3 +5,5 @@ Welcome to the Rasterizer_from_scratch wiki!
 ![Filled_tries](https://github.com/rupak10987/Rasterizer_from_scratch/blob/1594465c40c8ed462415f3599623397bd2fb0321/Dev_Log_IMG/2_filled_tries.PNG)
 # Dev Log 3: 3D projection
 ![3D Projection](https://github.com/rupak10987/Rasterizer_from_scratch/blob/890d2187176412007037529b636dcc2dd86cd962/Dev_Log_IMG/3d_projection.PNG)
+# Dev Log 4: 3d model Loading from any modeling soft
+![Model](https://github.com/rupak10987/Rasterizer_from_scratch/blob/83c5f04ec208941dbd665462a3cdbc7f7a5e3cb6/Dev_Log_IMG/Model.PNG)
