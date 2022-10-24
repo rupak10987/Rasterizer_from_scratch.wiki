@@ -7,5 +7,5 @@ Welcome to the Rasterizer_from_scratch wiki!
 ![3D Projection](https://github.com/rupak10987/Rasterizer_from_scratch/blob/890d2187176412007037529b636dcc2dd86cd962/Dev_Log_IMG/3d_projection.PNG)
 # Dev Log 4: 3d model Loading from any modeling soft
 ![Model](https://github.com/rupak10987/Rasterizer_from_scratch/blob/83c5f04ec208941dbd665462a3cdbc7f7a5e3cb6/Dev_Log_IMG/Model.PNG)
-#Dev Log 5: Face Color Buffer Implementation
+# Dev Log 5: Face Color Buffer Implementation
 ![Model With Colored Faces](https://github.com/rupak10987/Rasterizer_from_scratch/blob/5447413ae74eefe653030c2d5c2ed620e8b6c3a5/Dev_Log_IMG/Face_col_Model.PNG)
