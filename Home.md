@@ -9,3 +9,4 @@ Welcome to the Rasterizer_from_scratch wiki!
 ![Model](https://github.com/rupak10987/Rasterizer_from_scratch/blob/83c5f04ec208941dbd665462a3cdbc7f7a5e3cb6/Dev_Log_IMG/Model.PNG)
 # Dev Log 5: Face Color Buffer Implementation
 ![Model With Colored Faces](https://github.com/rupak10987/Rasterizer_from_scratch/blob/5447413ae74eefe653030c2d5c2ed620e8b6c3a5/Dev_Log_IMG/Face_col_Model.PNG)
+# Dev Log 6: Supports High Vertex count models
