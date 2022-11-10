@@ -15,3 +15,5 @@ Welcome to the Rasterizer_from_scratch wiki!
 ![Frog](https://github.com/rupak10987/Rasterizer_from_scratch/blob/65248d17cacc832228a32a752bfca76178fb57f1/Dev_Log_IMG/frog2.PNG)
 # Dev Log 8:Hidden Face Removal
 ![frog_with_removed_hidden_faces](https://github.com/rupak10987/Rasterizer_from_scratch/blob/43f97ed7104f4eda77418febf2a3be67fc0baea6/Dev_Log_IMG/hidden_face_removal.PNG)
+# Dev Log 9: Flat Shading
+![Flat_shaded_render](https://github.com/rupak10987/Rasterizer_from_scratch/blob/b76c372d93e90b46e52bf94c9817de3957750923/Dev_Log_IMG/light.PNG)
